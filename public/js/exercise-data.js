@@ -1,15 +1,15 @@
 // Exercise data generated from workout_history_data_categorized.json
 const exerciseData = {
   "metadata": {
-    "generated_at": "2026-11-03T06:37:56.355131",
+    "generated_at": "2026-12-14T22:56:25.850851",
     "source": "raw revision files (regenerated)",
-    "total_files_processed": 227,
+    "total_files_processed": 258,
     "summary": {
-      "total_workouts": 227,
-      "total_days": 187,
+      "total_workouts": 258,
+      "total_days": 212,
       "date_range": {
         "start": "2023-07-31",
-        "end": "2026-10-30"
+        "end": "2026-12-09"
       },
       "daily_workout_counts": {
         "2024-09-27": 1,
@@ -100,7 +100,28 @@ const exerciseData = {
         "2025-09-19": 2,
         "2025-09-22": 1,
         "2025-09-24": 2,
+        "2025-10-03": 1,
+        "2025-10-06": 1,
+        "2025-10-08": 2,
+        "2025-10-15": 2,
+        "2025-10-17": 2,
+        "2025-10-31": 1,
+        "2025-11-05": 1,
+        "2025-11-10": 1,
+        "2025-11-12": 1,
+        "2025-11-17": 1,
+        "2025-11-19": 1,
+        "2025-11-21": 1,
+        "2025-11-24": 1,
+        "2025-12-03": 2,
+        "2025-12-05": 1,
+        "2025-12-08": 1,
+        "2025-12-10": 1,
+        "2025-12-24": 1,
+        "2026-01-05": 2,
+        "2026-01-07": 1,
         "2026-01-09": 1,
+        "2026-01-12": 1,
         "2026-01-16": 1,
         "2026-01-21": 1,
         "2026-01-30": 1,
@@ -167,6 +188,10 @@ const exerciseData = {
         "2026-10-19": 1,
         "2026-10-28": 1,
         "2026-10-30": 1,
+        "2026-11-05": 1,
+        "2026-11-06": 2,
+        "2026-11-11": 1,
+        "2026-12-09": 1,
         "2023-07-31": 2,
         "2023-08-02": 2,
         "2023-08-04": 1,
@@ -201,30 +226,30 @@ const exerciseData = {
         "2024-09-25": 1
       },
       "exercise_counts_by_category": {
-        "Warmup": 993,
-        "Cardio": 213,
-        "Strength": 369,
-        "Accessory": 1589,
+        "Warmup": 1113,
+        "Cardio": 226,
+        "Strength": 418,
+        "Accessory": 1821,
         "Recovery": 14
       },
       "most_common_exercises": {
-        "Db floor press": 33,
-        "Band hydrant": 31,
-        "Band kickback": 28,
-        "Basic crunch": 28,
-        "Leg lift": 28,
+        "Band kickback": 37,
+        "Band hydrant": 36,
+        "Db floor press": 34,
+        "Basic crunch": 33,
+        "Leg lift": 32,
+        "Band bridge": 27,
+        "Pointer": 26,
         "Sh tap": 26,
         "Band facepull": 26,
-        "Band bridge": 25,
-        "Band press": 23,
-        "Leg curl": 23,
-        "Bikes": 22,
-        "Push up": 21,
-        "Kb swing": 20,
-        "Burpee": 20,
-        "Hip thrust": 20
+        "Kb swing 20": 26,
+        "Leg curl": 26,
+        "Band press": 24,
+        "Band curl": 24,
+        "Bikes": 23,
+        "Push up": 23
       },
-      "total_unique_exercises": 911
+      "total_unique_exercises": 956
     }
   },
   "categorized_exercises": {
@@ -416,7 +441,7 @@ const exerciseData = {
         "filename": "revision_100575_2024-10-04_14-58-03.txt"
       },
       {
-        "exercise": "M.c",
+        "exercise": "M.c.",
         "phase": "Tabata",
         "date": "2024-10-04",
         "filename": "revision_100576_2024-10-04_14-58-31.txt"
@@ -464,7 +489,7 @@ const exerciseData = {
         "filename": "revision_100576_2024-10-04_14-58-31.txt"
       },
       {
-        "exercise": "M.c",
+        "exercise": "M.c.",
         "phase": "Tabata",
         "date": "2024-10-04",
         "filename": "revision_100616_2024-10-04_15-40-30.txt"
@@ -1640,7 +1665,7 @@ const exerciseData = {
         "filename": "revision_105165_2025-02-21_16-00-14.txt"
       },
       {
-        "exercise": "Pointers",
+        "exercise": "Pointer",
         "phase": "30/10x3",
         "date": "2025-02-21",
         "filename": "revision_105165_2025-02-21_16-00-14.txt"
@@ -1760,7 +1785,7 @@ const exerciseData = {
         "filename": "revision_105830_2025-03-12_14-59-21.txt"
       },
       {
-        "exercise": "f/b lunge L",
+        "exercise": "f/b lunge l",
         "phase": "Tabata",
         "date": "2025-03-12",
         "filename": "revision_105830_2025-03-12_14-59-21.txt"
@@ -1850,7 +1875,7 @@ const exerciseData = {
         "filename": "revision_105942_2025-03-24_14-46-45.txt"
       },
       {
-        "exercise": "f/b lunge L",
+        "exercise": "f/b lunge l",
         "phase": "Tabata",
         "date": "2025-03-24",
         "filename": "revision_105942_2025-03-24_14-46-45.txt"
@@ -2540,7 +2565,7 @@ const exerciseData = {
         "filename": "revision_108437_2025-06-27_14-57-34.txt"
       },
       {
-        "exercise": "Pointers",
+        "exercise": "Pointer",
         "phase": "Tabata",
         "date": "2025-06-27",
         "filename": "revision_108437_2025-06-27_14-57-34.txt"
@@ -2744,7 +2769,7 @@ const exerciseData = {
         "filename": "revision_108849_2025-08-08_14-53-15.txt"
       },
       {
-        "exercise": "Pointers",
+        "exercise": "Pointer",
         "phase": "30/10x3",
         "date": "2025-08-08",
         "filename": "revision_108849_2025-08-08_14-53-15.txt"
@@ -3326,6 +3351,636 @@ const exerciseData = {
         "filename": "revision_109624_2025-09-24_14-46-23.txt"
       },
       {
+        "exercise": "Leg circle L",
+        "phase": "Tabata",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Leg circle R",
+        "phase": "Tabata",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Side plank Reach L",
+        "phase": "Tabata",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Dead bug",
+        "phase": "30/10x3",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "Atwp",
+        "phase": "30/10x3",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "Lunge squat lunge",
+        "phase": "30/10x3",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "2 part get up L",
+        "phase": "30/10x3",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "2 part get up R",
+        "phase": "30/10x3",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Basic crunch",
+        "phase": "Tabata abs",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Circles left",
+        "phase": "Tabata abs",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Circles right",
+        "phase": "Tabata abs",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "V up",
+        "phase": "Tabata abs",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Squat pulse",
+        "phase": "Tabata legs",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Split sq right",
+        "phase": "Tabata legs",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Split sq left",
+        "phase": "Tabata legs",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Drop squat",
+        "phase": "Tabata legs",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Basic crunch",
+        "phase": "Tabata abs",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Circles left",
+        "phase": "Tabata abs",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Circles right",
+        "phase": "Tabata abs",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "V up",
+        "phase": "Tabata abs",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Squat pulse",
+        "phase": "Tabata legs",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Split sq right",
+        "phase": "Tabata legs",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Split sq left",
+        "phase": "Tabata legs",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Drop squat",
+        "phase": "Tabata legs",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Ab mat coffin",
+        "phase": "30/10x3",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Plank tap",
+        "phase": "30/10x3",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Pointer",
+        "phase": "30/10x3",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Ab mat coffin",
+        "phase": "30/10x3",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Plank tap",
+        "phase": "30/10x3",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Pointer",
+        "phase": "30/10x3",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Band h. Bridge",
+        "phase": "Tabata",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Band p. Squat",
+        "phase": "Tabata",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Band hydrant",
+        "phase": "Tabata",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Band p. Squat",
+        "phase": "Tabata",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Slider knee tuck",
+        "phase": "Tabata",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Obliques L",
+        "phase": "Tabata",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Obliques R",
+        "phase": "Tabata",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "See saw",
+        "phase": "Tabata",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Band 45 jack",
+        "phase": "Tabata",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Band f/b jack",
+        "phase": "Tabata",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Band hydrant",
+        "phase": "Tabata",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Band kickback",
+        "phase": "Tabata",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Band squat",
+        "phase": "30/10x3",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Band march",
+        "phase": "30/10x3",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Band hydrant",
+        "phase": "30/10x3",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Heels to heav",
+        "phase": "Tabata",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Flutter",
+        "phase": "Tabata",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Coffin",
+        "phase": "Tabata",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Bikes",
+        "phase": "Tabata",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Forward Lunge",
+        "phase": "Tabata",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "R. lunge",
+        "phase": "Tabata",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "L. lunge L",
+        "phase": "Tabata",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "L. lunge R",
+        "phase": "Tabata",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Toe touch",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "M.c.",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Russian twist",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Mod v up",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Band seal",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Band squat",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Band kickback",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Band bridge",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Basic crunch",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "M.c.",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Russian twist",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Reverse crunch",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Band seal",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Band squat",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Band kickback",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Band bridge",
+        "phase": "Tabata",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Step out lunge",
+        "phase": "Tabata",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "R. lunge",
+        "phase": "Tabata",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Curtsy L",
+        "phase": "Tabata",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Curtsy R",
+        "phase": "Tabata",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Ss left",
+        "phase": "Tabata",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "Ss right",
+        "phase": "Tabata",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "Wide out drops",
+        "phase": "Tabata",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "High knees",
+        "phase": "Tabata",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "Basic crunch",
+        "phase": "30/10x3",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Penguins",
+        "phase": "30/10x3",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Feet over kb",
+        "phase": "30/10x3",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Band f/b jack",
+        "phase": "Tabata",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Band hydrant",
+        "phase": "Tabata",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Band seal",
+        "phase": "Tabata",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Band jump sq",
+        "phase": "Tabata",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Plank tap",
+        "phase": "Tabata",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Dead bug L",
+        "phase": "Tabata",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Dead bug R",
+        "phase": "Tabata",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Bike crunch",
+        "phase": "Tabata",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Step out lunge L",
+        "phase": "Tabata",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Step out lunge R",
+        "phase": "Tabata",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "R lunge L",
+        "phase": "Tabata",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "R lunge R",
+        "phase": "Tabata",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Russian twist",
+        "phase": "Tabata",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Ab circles L",
+        "phase": "Tabata",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Ab circles R",
+        "phase": "Tabata",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Butterfly sit up",
+        "phase": "Tabata",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Russian twist",
+        "phase": "Tabata",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Ab circles L",
+        "phase": "Tabata",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Ab circles R",
+        "phase": "Tabata",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Butterfly sit up",
+        "phase": "Tabata",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "3 way crunch",
+        "phase": "30/10x3",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
+        "exercise": "L sit",
+        "phase": "30/10x3",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
+        "exercise": "Alt superman",
+        "phase": "30/10x3",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
+        "exercise": "Butterfly pump",
+        "phase": "30/10x3",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
+        "exercise": "Single leg hip bridge",
+        "phase": "30/10x3",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
         "exercise": "Band bridge",
         "phase": "30/10x3",
         "date": "2026-01-09",
@@ -3336,6 +3991,30 @@ const exerciseData = {
         "phase": "30/10x3",
         "date": "2026-01-09",
         "filename": "revision_110962_2026-01-09_16-02-57.txt"
+      },
+      {
+        "exercise": "Step out lunge",
+        "phase": "Tabata",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Rev lunge",
+        "phase": "Tabata",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Lat. step L",
+        "phase": "Tabata",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Lat. step R",
+        "phase": "Tabata",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
       },
       {
         "exercise": "Ab mat coffin",
@@ -3542,7 +4221,7 @@ const exerciseData = {
         "filename": "revision_111310_2026-02-20_16-00-33.txt"
       },
       {
-        "exercise": "Pointers",
+        "exercise": "Pointer",
         "phase": "30/10x3",
         "date": "2026-02-20",
         "filename": "revision_111310_2026-02-20_16-00-33.txt"
@@ -4550,7 +5229,7 @@ const exerciseData = {
         "filename": "revision_112898_2026-07-24_15-00-41.txt"
       },
       {
-        "exercise": "M.c",
+        "exercise": "M.c.",
         "phase": "Tabata",
         "date": "2026-07-24",
         "filename": "revision_112898_2026-07-24_15-00-41.txt"
@@ -5198,6 +5877,72 @@ const exerciseData = {
         "filename": "revision_113956_2026-10-19_15-01-26.txt"
       },
       {
+        "exercise": "Band squat",
+        "phase": "30/10x3",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Band lateral taps",
+        "phase": "30/10x3",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Band squat",
+        "phase": "30/10x3",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Band plank jack",
+        "phase": "30/10x3",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Basic crunch",
+        "phase": "30/10x3",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Penguins",
+        "phase": "30/10x3",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Feet over kb",
+        "phase": "30/10x3",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Band f/b jack",
+        "phase": "Tabata",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Band hydrant",
+        "phase": "Tabata",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Band seal",
+        "phase": "Tabata",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Band jump sq",
+        "phase": "Tabata",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
         "exercise": "See saw plank",
         "phase": "30/10x3",
         "date": "2023-07-31",
@@ -5546,7 +6291,7 @@ const exerciseData = {
         "filename": "revision_93087_2024-04-19_14-57-35.txt"
       },
       {
-        "exercise": "M.c",
+        "exercise": "M.c.",
         "phase": "Tabata",
         "date": "2024-04-19",
         "filename": "revision_93087_2024-04-19_14-57-35.txt"
@@ -6718,6 +7463,72 @@ const exerciseData = {
         "filename": "revision_109591_2025-09-22_14-29-59.txt"
       },
       {
+        "exercise": "Drop squat",
+        "phase": "Chipper 20/15/10",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "M.c.",
+        "phase": "Chipper 20/15/10",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Butterfly pump",
+        "phase": "Chipper 20/15/10",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "2 part get up",
+        "phase": "Ladder 1 to 5",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "Db push up row",
+        "phase": "Ladder 2 to 6",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Kb deadlift to high pull",
+        "phase": "Ladder 2 to 6",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Drop squat",
+        "phase": "Chipper 20/15/10",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Double crunch",
+        "phase": "Chipper 20/15/10",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Kb swing",
+        "phase": "Ladder",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Band chest flye",
+        "phase": "Ladder",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Knee tuck",
+        "phase": "Ladder",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
         "exercise": "Band full row",
         "phase": "Chipper 20/15/10",
         "date": "2026-01-30",
@@ -7154,6 +7965,18 @@ const exerciseData = {
         "phase": "Ladder 2-10",
         "date": "2026-10-19",
         "filename": "revision_113956_2026-10-19_15-01-26.txt"
+      },
+      {
+        "exercise": "Push up",
+        "phase": "Ladder 5 up (5min)",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "Db dead/hip pull",
+        "phase": "Ladder 5 up (5min)",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
       },
       {
         "exercise": "2 part get up",
@@ -8640,6 +9463,276 @@ const exerciseData = {
         "filename": "revision_109481_2025-09-17_14-51-56.txt"
       },
       {
+        "exercise": "Db alt thruster 20",
+        "phase": "Emom",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Renegade row 16",
+        "phase": "Emom",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Kb swing 20",
+        "phase": "Emom",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Band punches 50",
+        "phase": "Emom",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Db alt thruster 20",
+        "phase": "Emom",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Band swims 30",
+        "phase": "Emom",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Kb swing 20",
+        "phase": "Emom",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Band punches 50",
+        "phase": "Emom",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Sumo dlhp 15",
+        "phase": "Emom",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Plank up 10",
+        "phase": "Emom",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Squat arnold 15",
+        "phase": "Emom",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Sh tap ddtt 10",
+        "phase": "Emom",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Sumo dlhp 15",
+        "phase": "Emom",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "B. chest press 20",
+        "phase": "Emom",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "\u00be squats 20",
+        "phase": "Emom",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Sh tap ddtt 10",
+        "phase": "Emom",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Band row",
+        "phase": "Spartan",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Band press",
+        "phase": "Spartan",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Pull through",
+        "phase": "Spartan",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Band piston row 40",
+        "phase": "Emom",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Pull thru 25",
+        "phase": "Emom",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Band punches 40",
+        "phase": "Emom",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Heels elev squat 15",
+        "phase": "Emom",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Kb swing 20",
+        "phase": "Emom",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Db L sit 20",
+        "phase": "Emom",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Kb clean 10",
+        "phase": "Emom",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Db push press",
+        "phase": "Emom",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Db thruster 20",
+        "phase": "Emom",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Band skiers 30",
+        "phase": "Emom",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Kb swing 20",
+        "phase": "Emom",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Band punches 50",
+        "phase": "Emom",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Db thruster 20",
+        "phase": "Emom",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Band skiers 30",
+        "phase": "Emom",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Kb swing 20",
+        "phase": "Emom",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Band punches 50",
+        "phase": "Emom",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Seated band row",
+        "phase": "Spartan",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Db \u00be squats",
+        "phase": "Spartan",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Band chest press",
+        "phase": "Spartan",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Seated band row",
+        "phase": "Spartan",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Db \u00be squats",
+        "phase": "Spartan",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Band chest press",
+        "phase": "Spartan",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Band piston row 50",
+        "phase": "Emom",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
+        "exercise": "Kb swing 20",
+        "phase": "Emom",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
+        "exercise": "Band punches 50",
+        "phase": "Emom",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
+        "exercise": "Heels elev squat 15",
+        "phase": "Emom",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
         "exercise": "Wide outs 40",
         "phase": "Emom",
         "date": "2026-01-16",
@@ -9402,6 +10495,30 @@ const exerciseData = {
         "filename": "revision_113868_2026-10-16_15-00-04.txt"
       },
       {
+        "exercise": "Drop squat 30",
+        "phase": "Emom",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "V crunch 30",
+        "phase": "Emom",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "Kb swing 20",
+        "phase": "Emom",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "Feet over kb 20",
+        "phase": "Emom",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
         "exercise": "Band punch 50",
         "phase": "Emom",
         "date": "2023-07-31",
@@ -9824,7 +10941,7 @@ const exerciseData = {
         "filename": "revision_100616_2024-10-04_15-40-30.txt"
       },
       {
-        "exercise": "Db o.h. Tricep",
+        "exercise": "Db o.h. tricep",
         "phase": "3x10",
         "date": "2024-10-04",
         "filename": "revision_100616_2024-10-04_15-40-30.txt"
@@ -9950,7 +11067,7 @@ const exerciseData = {
         "filename": "revision_101054_2024-10-14_14-58-07.txt"
       },
       {
-        "exercise": "Db o.h. Tricep",
+        "exercise": "Db o.h. tricep",
         "phase": "3 x 12",
         "date": "2024-10-14",
         "filename": "revision_101054_2024-10-14_14-58-07.txt"
@@ -10298,7 +11415,7 @@ const exerciseData = {
         "filename": "revision_101721_2024-11-01_14-59-52.txt"
       },
       {
-        "exercise": "Band kickbacks",
+        "exercise": "Band kickback",
         "phase": "2 x 12",
         "date": "2024-11-01",
         "filename": "revision_101721_2024-11-01_14-59-52.txt"
@@ -10358,7 +11475,7 @@ const exerciseData = {
         "filename": "revision_101729_2024-11-01_15-13-05.txt"
       },
       {
-        "exercise": "Band kickbacks",
+        "exercise": "Band kickback",
         "phase": "3 x 12",
         "date": "2024-11-01",
         "filename": "revision_101729_2024-11-01_15-13-05.txt"
@@ -12152,7 +13269,7 @@ const exerciseData = {
         "filename": "revision_106331_2025-04-04_14-58-51.txt"
       },
       {
-        "exercise": "Pointers",
+        "exercise": "Pointer",
         "phase": "3 x 10",
         "date": "2025-04-04",
         "filename": "revision_106331_2025-04-04_14-58-51.txt"
@@ -12758,7 +13875,7 @@ const exerciseData = {
         "filename": "revision_107764_2025-05-12_14-58-02.txt"
       },
       {
-        "exercise": "Db o.h. Tricep",
+        "exercise": "Db o.h. tricep",
         "phase": "3 x 12",
         "date": "2025-05-12",
         "filename": "revision_107764_2025-05-12_14-58-02.txt"
@@ -14024,6 +15141,1086 @@ const exerciseData = {
         "filename": "revision_109624_2025-09-24_14-46-23.txt"
       },
       {
+        "exercise": "Rdl",
+        "phase": "Complex 4x8",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Thruster",
+        "phase": "Complex 4x8",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Renegade row",
+        "phase": "Complex 4x8",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Plank tricep extension",
+        "phase": "Complex 4x8",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Db curl",
+        "phase": "3 x 10",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Db tricep ext",
+        "phase": "3 x 10",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Single hip thrust",
+        "phase": "3 x 10",
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt"
+      },
+      {
+        "exercise": "Bulgarian curl",
+        "phase": "3 x 10",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "Renegade row",
+        "phase": "3 x 10",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "Db tricep ext",
+        "phase": "3 x 10",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "Db side lateral",
+        "phase": "3 x 10",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "Kb swing",
+        "phase": "3 x 10",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "L sit abs",
+        "phase": "3 x 10",
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt"
+      },
+      {
+        "exercise": "Wide drops 10",
+        "phase": "3 min ramp",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Cross m.c. 20",
+        "phase": "3 min ramp",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Sh. tap 20",
+        "phase": "3 min ramp",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "R. lunge curtsy",
+        "phase": "3x8",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Alt curl press",
+        "phase": "3x8",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Wall sit curl",
+        "phase": "60/15x1",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Plank up",
+        "phase": "60/15x1",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "Lunge squat lunge",
+        "phase": "60/15x1",
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt"
+      },
+      {
+        "exercise": "2 part get up L",
+        "phase": "40/10x3",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "2 part get up R",
+        "phase": "40/10x3",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Wide outs 10",
+        "phase": "3 min ramp",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Cross m.c. 20",
+        "phase": "3 min ramp",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Sh. tap 20",
+        "phase": "3 min ramp",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "R. lunge curtsy",
+        "phase": "3x8",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Alt curl press",
+        "phase": "3x8",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Wall sit",
+        "phase": "60/15x1",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Plank up",
+        "phase": "60/15x1",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Lunge squat lunge",
+        "phase": "60/15x1",
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt"
+      },
+      {
+        "exercise": "Plank row l/r",
+        "phase": "3 x 12",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Single LHT l/r",
+        "phase": "3 x 12",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Feet over db l/r",
+        "phase": "3 x 12",
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt"
+      },
+      {
+        "exercise": "Plank row l/r",
+        "phase": "3 x 12",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Single LHT l/r",
+        "phase": "3 x 12",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Feet over db l/r",
+        "phase": "3 x 12",
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt"
+      },
+      {
+        "exercise": "Band squat row",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Cross chest press",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Ab mat butterfly sit up",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Band face pull",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Bridge chest press",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Thoracic mob",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "1.5 hip thrust L",
+        "phase": "40x15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "1.5 hip thrust R",
+        "phase": "40x15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Hip flexor mob L/R",
+        "phase": "40x15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Arm finisher",
+        "phase": "40x15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt"
+      },
+      {
+        "exercise": "Band squat row",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Cross chest press",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Ab mat butterfly sit up",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Band face pull",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Bridge chest press",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Thoracic mob",
+        "phase": "40/15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Db rdl",
+        "phase": "40x15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Band curl",
+        "phase": "40x15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Hip flexor mob L/R",
+        "phase": "40x15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Arm finisher",
+        "phase": "40x15x2",
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt"
+      },
+      {
+        "exercise": "Db step ups",
+        "phase": "3x8",
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt"
+      },
+      {
+        "exercise": "Plank lat row",
+        "phase": "3x8",
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt"
+      },
+      {
+        "exercise": "1 \u00bd RDL",
+        "phase": "3x8",
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt"
+      },
+      {
+        "exercise": "Rev. lunge to curtsy",
+        "phase": "3x8",
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt"
+      },
+      {
+        "exercise": "Push up",
+        "phase": "3x8",
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt"
+      },
+      {
+        "exercise": "Db pullover",
+        "phase": "3x8",
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt"
+      },
+      {
+        "exercise": "Wall sit curl",
+        "phase": "2x15",
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt"
+      },
+      {
+        "exercise": "Db kickbacks",
+        "phase": "2x15",
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt"
+      },
+      {
+        "exercise": "Calf raise",
+        "phase": "2x15",
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt"
+      },
+      {
+        "exercise": "Leg lift",
+        "phase": "25/10x3",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Flutter",
+        "phase": "25/10x3",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Toe touch",
+        "phase": "25/10x3",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Cross flutters",
+        "phase": "25/10x3",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Band single bridge L",
+        "phase": "25/10x3",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Abduction",
+        "phase": "25/10x3",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Bridge R",
+        "phase": "25/10x3",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Abduction",
+        "phase": "25/10x3",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Band drag curl",
+        "phase": "2 x 15",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Band kickback",
+        "phase": "2 x 15",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Box jump sqats",
+        "phase": "2 x 15",
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt"
+      },
+      {
+        "exercise": "Rdl",
+        "phase": "Complex 5x5",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "High pull",
+        "phase": "Complex 5x5",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "1 \u00bd squat",
+        "phase": "Complex 5x5",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Hang clean",
+        "phase": "Complex 5x5",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Alt box ch press",
+        "phase": "3x10",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Single Hip thurst",
+        "phase": "3x10",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Kb curl",
+        "phase": "3 x 12",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Tricep plank",
+        "phase": "3 x 12",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Butterfly bridge",
+        "phase": "3 x 12",
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt"
+      },
+      {
+        "exercise": "Bulgarians l/r",
+        "phase": "3 x 10",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Band straight arm lat pull",
+        "phase": "3 x 10",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Db bicep curl",
+        "phase": "3 x 10",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Slider leg curl",
+        "phase": "3 x 12",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Band chest press",
+        "phase": "3 x 12",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Db kickbacks",
+        "phase": "3 x 12",
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt"
+      },
+      {
+        "exercise": "Db ab march",
+        "phase": "25/10x3",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Band pallof press L",
+        "phase": "25/10x3",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Band pallof press R",
+        "phase": "25/10x3",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Drag curl",
+        "phase": "3 x 12",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Kick back",
+        "phase": "3 x 12",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Single leg bridge pulse",
+        "phase": "3 x 12",
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt"
+      },
+      {
+        "exercise": "Plank dip",
+        "phase": "25/10x3",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Side plank p. L",
+        "phase": "25/10x3",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Side plank p. R",
+        "phase": "25/10x3",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Butterfly pump",
+        "phase": "25/10x3",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Single bridge l",
+        "phase": "25/10x3",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Single bridge r",
+        "phase": "25/10x3",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Get ups 5 min",
+        "phase": "25/10x3",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Db one arm row",
+        "phase": "3x12",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Kb sumo dl",
+        "phase": "3x12",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Butterfly sit up",
+        "phase": "3x12",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Db floor press",
+        "phase": "3x12",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Wall sit shoulder glide",
+        "phase": "3x12",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Leg lift",
+        "phase": "3x12",
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt"
+      },
+      {
+        "exercise": "Press bridge",
+        "phase": "3 x 12",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Staggered Rdl to row",
+        "phase": "3 x 12",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Wall sit sh glide",
+        "phase": "60 sec.",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "Sh tap dd toe touch",
+        "phase": "60 sec.",
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt"
+      },
+      {
+        "exercise": "One arm row",
+        "phase": "3 x 10",
+        "date": "2025-11-24",
+        "filename": "revision_110460_2025-11-24_16-01-33.txt"
+      },
+      {
+        "exercise": "Rdl",
+        "phase": "3 x 10",
+        "date": "2025-11-24",
+        "filename": "revision_110460_2025-11-24_16-01-33.txt"
+      },
+      {
+        "exercise": "Strict press",
+        "phase": "3 x 10",
+        "date": "2025-11-24",
+        "filename": "revision_110460_2025-11-24_16-01-33.txt"
+      },
+      {
+        "exercise": "Heels elev squat",
+        "phase": "3 x 10",
+        "date": "2025-11-24",
+        "filename": "revision_110460_2025-11-24_16-01-33.txt"
+      },
+      {
+        "exercise": "Band drag curl",
+        "phase": "3 x 10",
+        "date": "2025-11-24",
+        "filename": "revision_110460_2025-11-24_16-01-33.txt"
+      },
+      {
+        "exercise": "Db lying tricep",
+        "phase": "3 x 10",
+        "date": "2025-11-24",
+        "filename": "revision_110460_2025-11-24_16-01-33.txt"
+      },
+      {
+        "exercise": "Man maker",
+        "phase": "3 x 10",
+        "date": "2025-11-24",
+        "filename": "revision_110460_2025-11-24_16-01-33.txt"
+      },
+      {
+        "exercise": "Stretch",
+        "phase": "3 x 10",
+        "date": "2025-11-24",
+        "filename": "revision_110460_2025-11-24_16-01-33.txt"
+      },
+      {
+        "exercise": "Band drag curl",
+        "phase": "2 x 12",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Band o.h. Tricep",
+        "phase": "2 x 12",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Leg curl",
+        "phase": "2 x 12",
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt"
+      },
+      {
+        "exercise": "Band drag curl",
+        "phase": "2 x 12",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Band o.h. Tricep",
+        "phase": "2 x 12",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Leg curl",
+        "phase": "2 x 12",
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt"
+      },
+      {
+        "exercise": "Plank dip",
+        "phase": "25/10x3",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Oblique L",
+        "phase": "25/10x3",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Oblique R",
+        "phase": "25/10x3",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Band face pull",
+        "phase": "3x12",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Sumo d.l.",
+        "phase": "3x12",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Butterfly sit up",
+        "phase": "3x12",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Db tricep floor press",
+        "phase": "3 x 10",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Heels elev squat",
+        "phase": "3 x 10",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Db hammer curl",
+        "phase": "3 x 10",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Wall sit shoulder glide",
+        "phase": "60 sec x 1",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Thoracic mobility L",
+        "phase": "60 sec x 1",
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt"
+      },
+      {
+        "exercise": "Band chest flye",
+        "phase": "3 x 12",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "Band bridge lat pull",
+        "phase": "3 x 12",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "Stag. rdl",
+        "phase": "3 x 12",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "Band seated row",
+        "phase": "3 x 12",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "Pull thru",
+        "phase": "3 x 12",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "Db o.h. tricep",
+        "phase": "3 x 12",
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt"
+      },
+      {
+        "exercise": "Db goblet squat",
+        "phase": "60/40/30 (15 off)",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Band swim",
+        "phase": "60/40/30 (15 off)",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Db sumo dl",
+        "phase": "60/40/30 (15 off)",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Band Punch",
+        "phase": "60/40/30 (15 off)",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Dd toe touch",
+        "phase": "60/40/30 (15 off)",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Band curl",
+        "phase": "2 x 15",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Band kickback",
+        "phase": "2 x 15",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Slider knee tuck",
+        "phase": "2 x 15",
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt"
+      },
+      {
+        "exercise": "Single band row",
+        "phase": "3 x 10",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Ss curl L/R",
+        "phase": "3 x 10",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Slider leg curl",
+        "phase": "3 x 10",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Single band chest press",
+        "phase": "3 x 12",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Bridge tricep extension",
+        "phase": "3 x 12",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Calf raise",
+        "phase": "3 x 12",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Drop squat",
+        "phase": "30/30/30",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "Flutter",
+        "phase": "30/30/30",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "swims",
+        "phase": "30/30/30",
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt"
+      },
+      {
+        "exercise": "M.c. 10",
+        "phase": "3 min ramp",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Plank jack 10",
+        "phase": "3 min ramp",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Wide outs 10",
+        "phase": "3 min ramp",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "1 \u00bd hip thrust",
+        "phase": "3x8",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Single bridge to chest press",
+        "phase": "3x8",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "Db hammer curl",
+        "phase": "3x8",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "finisher",
+        "phase": "3x8",
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt"
+      },
+      {
+        "exercise": "M.c. 10",
+        "phase": "3 min ramp",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Plank jack 10",
+        "phase": "3 min ramp",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Wide outs 10",
+        "phase": "3 min ramp",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "1 \u00bd hip thrust",
+        "phase": "3x8",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Band pressdown",
+        "phase": "3x8",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Db hammer curl",
+        "phase": "3x8",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "finisher",
+        "phase": "3x8",
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt"
+      },
+      {
+        "exercise": "Drag curl",
+        "phase": "3 x 12",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
+        "exercise": "Kick back",
+        "phase": "3 x 12",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
+        "exercise": "Easy leg curls",
+        "phase": "3 x 12",
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt"
+      },
+      {
         "exercise": "Ab mat coffin",
         "phase": "25/10x3",
         "date": "2026-01-09",
@@ -14078,7 +16275,43 @@ const exerciseData = {
         "filename": "revision_110962_2026-01-09_16-02-57.txt"
       },
       {
-        "exercise": "Leg lifts",
+        "exercise": "Db bent row",
+        "phase": "3 x 10",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Single press bridge",
+        "phase": "3 x 10",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Leg curl",
+        "phase": "3 x 10",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "21s",
+        "phase": "3 x 10",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Band curl",
+        "phase": "3 x 10",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Band kickback",
+        "phase": "3 x 10",
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt"
+      },
+      {
+        "exercise": "Leg lift",
         "phase": "3 x 10",
         "date": "2026-01-16",
         "filename": "revision_111099_2026-01-16_16-41-06.txt"
@@ -14090,7 +16323,7 @@ const exerciseData = {
         "filename": "revision_111099_2026-01-16_16-41-06.txt"
       },
       {
-        "exercise": "Pointers",
+        "exercise": "Pointer",
         "phase": "3 x 10",
         "date": "2026-01-16",
         "filename": "revision_111099_2026-01-16_16-41-06.txt"
@@ -14300,7 +16533,7 @@ const exerciseData = {
         "filename": "revision_111155_2026-02-04_15-55-36.txt"
       },
       {
-        "exercise": "Band curls",
+        "exercise": "Band curl",
         "phase": "3 x 12",
         "date": "2026-02-04",
         "filename": "revision_111155_2026-02-04_15-55-36.txt"
@@ -14720,7 +16953,7 @@ const exerciseData = {
         "filename": "revision_111727_2026-03-18_15-00-56.txt"
       },
       {
-        "exercise": "L sits",
+        "exercise": "L sit",
         "phase": "60/45/30",
         "date": "2026-03-18",
         "filename": "revision_111727_2026-03-18_15-00-56.txt"
@@ -16172,7 +18405,7 @@ const exerciseData = {
         "filename": "revision_112512_2026-06-29_14-59-41.txt"
       },
       {
-        "exercise": "M.c",
+        "exercise": "M.c.",
         "phase": "2 x 30",
         "date": "2026-07-01",
         "filename": "revision_112560_2026-07-01_15-01-03.txt"
@@ -16574,7 +18807,7 @@ const exerciseData = {
         "filename": "revision_112899_2026-07-27_14-31-37.txt"
       },
       {
-        "exercise": "atwp",
+        "exercise": "Atwp",
         "phase": "25/10x3",
         "date": "2026-07-27",
         "filename": "revision_112899_2026-07-27_14-31-37.txt"
@@ -16664,7 +18897,7 @@ const exerciseData = {
         "filename": "revision_113015_2026-07-27_15-01-06.txt"
       },
       {
-        "exercise": "atwp",
+        "exercise": "Atwp",
         "phase": "25/10x3",
         "date": "2026-07-27",
         "filename": "revision_113015_2026-07-27_15-01-06.txt"
@@ -17456,7 +19689,7 @@ const exerciseData = {
         "filename": "revision_113583_2026-09-30_15-01-47.txt"
       },
       {
-        "exercise": "Leg lifts",
+        "exercise": "Leg lift",
         "phase": "45/35/25",
         "date": "2026-09-30",
         "filename": "revision_113583_2026-09-30_15-01-47.txt"
@@ -17474,7 +19707,7 @@ const exerciseData = {
         "filename": "revision_113666_2026-10-02_15-00-59.txt"
       },
       {
-        "exercise": "atwp",
+        "exercise": "Atwp",
         "phase": "40/15x2",
         "date": "2026-10-02",
         "filename": "revision_113666_2026-10-02_15-00-59.txt"
@@ -17492,7 +19725,7 @@ const exerciseData = {
         "filename": "revision_113864_2026-10-14_15-01-43.txt"
       },
       {
-        "exercise": "M.c",
+        "exercise": "M.c.",
         "phase": "3 min ramp",
         "date": "2026-10-14",
         "filename": "revision_113864_2026-10-14_15-01-43.txt"
@@ -17730,6 +19963,282 @@ const exerciseData = {
         "phase": "3 x 12",
         "date": "2026-10-30",
         "filename": "revision_113988_2026-10-30_14-59-21.txt"
+      },
+      {
+        "exercise": "Criss cross leg lifts",
+        "phase": "Abs 3 x 10",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Side plank clams L/R",
+        "phase": "Abs 3 x 10",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Pointer",
+        "phase": "Abs 3 x 10",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Db drop squat",
+        "phase": "3 min ramp 10 reps",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Shoulder tap",
+        "phase": "3 min ramp 10 reps",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Dd toe touch",
+        "phase": "3 min ramp 10 reps",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Incline bench",
+        "phase": "3 x 12",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Db sumos",
+        "phase": "3 x 12",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Db one arm row",
+        "phase": "3 x 12",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Ss arnold press",
+        "phase": "3 x 12",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Db compex",
+        "phase": "Finisher",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "8 reps x 4",
+        "phase": "Finisher",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Db rdl",
+        "phase": "Finisher",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Db s. Rows",
+        "phase": "Finisher",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Db squat",
+        "phase": "Finisher",
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt"
+      },
+      {
+        "exercise": "Band bridge lat pull",
+        "phase": "40/15x2",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Alt floor press",
+        "phase": "40/15x2",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Butterfly sit up",
+        "phase": "40/15x2",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Bulgarian Split Squat",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Single leg curl",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Single calf raise",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Db tricep ext",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Db curl",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Box jump squat",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt"
+      },
+      {
+        "exercise": "Band bridge lat pull",
+        "phase": "40/15x2",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Alt floor press",
+        "phase": "40/15x2",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Ab mat butterfly sit up",
+        "phase": "40/15x2",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Bulgarian Split Squat",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Single leg curl",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Single calf raise",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Db tricep ext",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Db curl",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Box jump squat",
+        "phase": "3 x 10",
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt"
+      },
+      {
+        "exercise": "Plank hip dips",
+        "phase": "25/10x3",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "Star crunch",
+        "phase": "25/10x3",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "Superman hold",
+        "phase": "25/10x3",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "f/b lunge l",
+        "phase": "25/10x3",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "f/b lunge r",
+        "phase": "25/10x3",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "Static marches",
+        "phase": "25/10x3",
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt"
+      },
+      {
+        "exercise": "Db goblet squat",
+        "phase": "60/40/30 (15 off)",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Band swim",
+        "phase": "60/40/30 (15 off)",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Db sumo dl",
+        "phase": "60/40/30 (15 off)",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Dd sh tap dd toe touch",
+        "phase": "60/40/30 (15 off)",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Band curl",
+        "phase": "2 x 15",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Band kickback",
+        "phase": "2 x 15",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
+      },
+      {
+        "exercise": "Slider knee tuck",
+        "phase": "2 x 15",
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt"
       },
       {
         "exercise": "Rdl to row",
@@ -19532,7 +22041,7 @@ const exerciseData = {
           {
             "phase": "Tabata",
             "exercises": [
-              "M.c",
+              "M.c.",
               "Plank hip tap",
               "Heels to heaven",
               "Superman hold"
@@ -19568,7 +22077,7 @@ const exerciseData = {
           {
             "phase": "Tabata",
             "exercises": [
-              "M.c",
+              "M.c.",
               "Plank hip tap",
               "Heels to heaven",
               "Superman hold"
@@ -19596,7 +22105,7 @@ const exerciseData = {
             "phase": "3x10",
             "exercises": [
               "Db curl",
-              "Db o.h. Tricep",
+              "Db o.h. tricep",
               "Stag. rdl"
             ]
           }
@@ -19754,7 +22263,7 @@ const exerciseData = {
             "exercises": [
               "Bulgarian Split Squat",
               "One arm row",
-              "Db o.h. Tricep"
+              "Db o.h. tricep"
             ]
           },
           {
@@ -20124,7 +22633,7 @@ const exerciseData = {
             "phase": "2 x 12",
             "exercises": [
               "Band curl",
-              "Band kickbacks"
+              "Band kickback"
             ]
           }
         ]
@@ -20161,7 +22670,7 @@ const exerciseData = {
             "phase": "3 x 12",
             "exercises": [
               "Band curl",
-              "Band kickbacks",
+              "Band kickback",
               "Slider curls"
             ]
           }
@@ -21368,7 +23877,7 @@ const exerciseData = {
             "exercises": [
               "Ab mat coffin",
               "Plank tap",
-              "Pointers"
+              "Pointer"
             ]
           },
           {
@@ -21642,7 +24151,7 @@ const exerciseData = {
           {
             "phase": "Tabata",
             "exercises": [
-              "f/b lunge L",
+              "f/b lunge l",
               "f/b lunge r",
               "Curtsy L",
               "Cursty R"
@@ -21827,7 +24336,7 @@ const exerciseData = {
             "exercises": [
               "Wide outs",
               "f/b lunge r",
-              "f/b lunge L",
+              "f/b lunge l",
               "High knees",
               "Get ups"
             ]
@@ -22042,7 +24551,7 @@ const exerciseData = {
             "exercises": [
               "Criss cross leg lifts",
               "Side plank clams L/R",
-              "Pointers"
+              "Pointer"
             ]
           },
           {
@@ -22594,7 +25103,7 @@ const exerciseData = {
             "exercises": [
               "Band seated row",
               "Pull thru",
-              "Db o.h. Tricep"
+              "Db o.h. tricep"
             ]
           }
         ]
@@ -22880,7 +25389,7 @@ const exerciseData = {
               "Leg flutters",
               "Basic crunch",
               "Shoulder tap",
-              "Pointers",
+              "Pointer",
               "Band bridge",
               "Band hydrant",
               "Band kickback"
@@ -23095,7 +25604,7 @@ const exerciseData = {
             "exercises": [
               "Ab mat coffin",
               "Plank tap",
-              "Pointers"
+              "Pointer"
             ]
           },
           {
@@ -23870,6 +26379,1063 @@ const exerciseData = {
         ]
       }
     ],
+    "2025-10-03": [
+      {
+        "date": "2025-10-03",
+        "filename": "revision_109640_2025-10-03_14-55-46.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Leg circle L",
+              "Leg circle R",
+              "Side plank Reach L"
+            ]
+          },
+          {
+            "phase": "Chipper 20/15/10",
+            "exercises": [
+              "Drop squat",
+              "M.c.",
+              "Butterfly pump"
+            ]
+          },
+          {
+            "phase": "Complex 4x8",
+            "exercises": [
+              "Rdl",
+              "Thruster",
+              "Renegade row",
+              "Plank tricep extension"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Db curl",
+              "Db tricep ext",
+              "Single hip thrust"
+            ]
+          },
+          {
+            "phase": "Mobility",
+            "exercises": []
+          }
+        ]
+      }
+    ],
+    "2025-10-06": [
+      {
+        "date": "2025-10-06",
+        "filename": "revision_109641_2025-10-06_14-49-14.txt",
+        "phases": [
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "Dead bug",
+              "Atwp",
+              "Lunge squat lunge"
+            ]
+          },
+          {
+            "phase": "Ladder 1 to 5",
+            "exercises": [
+              "2 part get up"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Bulgarian curl",
+              "Renegade row",
+              "Db tricep ext"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Db side lateral",
+              "Kb swing",
+              "L sit abs"
+            ]
+          },
+          {
+            "phase": "60 sec.",
+            "exercises": []
+          }
+        ]
+      }
+    ],
+    "2025-10-08": [
+      {
+        "date": "2025-10-08",
+        "filename": "revision_109643_2025-10-08_14-53-35.txt",
+        "phases": [
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "2 part get up L",
+              "2 part get up R"
+            ]
+          },
+          {
+            "phase": "3 min ramp",
+            "exercises": [
+              "Wide drops 10",
+              "Cross m.c. 20",
+              "Sh. tap 20"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Db alt thruster 20",
+              "Renegade row 16",
+              "Kb swing 20",
+              "Band punches 50"
+            ]
+          },
+          {
+            "phase": "3x8",
+            "exercises": [
+              "R. lunge curtsy",
+              "Alt curl press"
+            ]
+          },
+          {
+            "phase": "60/15x1",
+            "exercises": [
+              "Wall sit curl",
+              "Plank up",
+              "Lunge squat lunge"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2025-10-08",
+        "filename": "revision_109676_2025-10-08_14-59-43.txt",
+        "phases": [
+          {
+            "phase": "40/10x3",
+            "exercises": [
+              "2 part get up L",
+              "2 part get up R"
+            ]
+          },
+          {
+            "phase": "3 min ramp",
+            "exercises": [
+              "Wide outs 10",
+              "Cross m.c. 20",
+              "Sh. tap 20"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Db alt thruster 20",
+              "Band swims 30",
+              "Kb swing 20",
+              "Band punches 50"
+            ]
+          },
+          {
+            "phase": "3x8",
+            "exercises": [
+              "R. lunge curtsy",
+              "Alt curl press"
+            ]
+          },
+          {
+            "phase": "60/15x1",
+            "exercises": [
+              "Wall sit",
+              "Plank up",
+              "Lunge squat lunge"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-10-15": [
+      {
+        "date": "2025-10-15",
+        "filename": "revision_109700_2025-10-15_14-37-07.txt",
+        "phases": [
+          {
+            "phase": "Tabata abs",
+            "exercises": [
+              "Basic crunch",
+              "Circles left",
+              "Circles right",
+              "V up"
+            ]
+          },
+          {
+            "phase": "Tabata legs",
+            "exercises": [
+              "Squat pulse",
+              "Split sq right",
+              "Split sq left",
+              "Drop squat"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Sumo dlhp 15",
+              "Plank up 10",
+              "Squat arnold 15",
+              "Sh tap ddtt 10"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Plank row l/r",
+              "Single LHT l/r",
+              "Feet over db l/r"
+            ]
+          },
+          {
+            "phase": "Finisher",
+            "exercises": []
+          }
+        ]
+      },
+      {
+        "date": "2025-10-15",
+        "filename": "revision_109752_2025-10-15_15-00-02.txt",
+        "phases": [
+          {
+            "phase": "Tabata abs",
+            "exercises": [
+              "Basic crunch",
+              "Circles left",
+              "Circles right",
+              "V up"
+            ]
+          },
+          {
+            "phase": "Tabata legs",
+            "exercises": [
+              "Squat pulse",
+              "Split sq right",
+              "Split sq left",
+              "Drop squat"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Sumo dlhp 15",
+              "B. chest press 20",
+              "\u00be squats 20",
+              "Sh tap ddtt 10"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Plank row l/r",
+              "Single LHT l/r",
+              "Feet over db l/r"
+            ]
+          },
+          {
+            "phase": "Finisher",
+            "exercises": []
+          }
+        ]
+      }
+    ],
+    "2025-10-17": [
+      {
+        "date": "2025-10-17",
+        "filename": "revision_109796_2025-10-17_15-01-36.txt",
+        "phases": [
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "Ab mat coffin",
+              "Plank tap",
+              "Pointer"
+            ]
+          },
+          {
+            "phase": "40/15x2",
+            "exercises": [
+              "Band squat row",
+              "Cross chest press",
+              "Ab mat butterfly sit up"
+            ]
+          },
+          {
+            "phase": "40/15x2",
+            "exercises": [
+              "Band face pull",
+              "Bridge chest press",
+              "Thoracic mob"
+            ]
+          },
+          {
+            "phase": "40x15x2",
+            "exercises": [
+              "1.5 hip thrust L",
+              "1.5 hip thrust R",
+              "Hip flexor mob L/R",
+              "Arm finisher"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2025-10-17",
+        "filename": "revision_109809_2025-10-17_15-37-26.txt",
+        "phases": [
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "Ab mat coffin",
+              "Plank tap",
+              "Pointer"
+            ]
+          },
+          {
+            "phase": "40/15x2",
+            "exercises": [
+              "Band squat row",
+              "Cross chest press",
+              "Ab mat butterfly sit up"
+            ]
+          },
+          {
+            "phase": "40/15x2",
+            "exercises": [
+              "Band face pull",
+              "Bridge chest press",
+              "Thoracic mob"
+            ]
+          },
+          {
+            "phase": "40x15x2",
+            "exercises": [
+              "Db rdl",
+              "Band curl",
+              "Hip flexor mob L/R",
+              "Arm finisher"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-10-31": [
+      {
+        "date": "2025-10-31",
+        "filename": "revision_109933_2025-10-31_14-59-43.txt",
+        "phases": [
+          {
+            "phase": "3x8",
+            "exercises": [
+              "Db step ups",
+              "Plank lat row",
+              "1 \u00bd RDL"
+            ]
+          },
+          {
+            "phase": "3x8",
+            "exercises": [
+              "Rev. lunge to curtsy",
+              "Push up",
+              "Db pullover"
+            ]
+          },
+          {
+            "phase": "2x15",
+            "exercises": [
+              "Wall sit curl",
+              "Db kickbacks",
+              "Calf raise"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-11-05": [
+      {
+        "date": "2025-11-05",
+        "filename": "revision_110168_2025-11-05_16-00-19.txt",
+        "phases": [
+          {
+            "phase": "25/10x3",
+            "exercises": [
+              "Leg lift",
+              "Flutter",
+              "Toe touch",
+              "Cross flutters"
+            ]
+          },
+          {
+            "phase": "25/10x3",
+            "exercises": [
+              "Band single bridge L",
+              "Abduction",
+              "Bridge R"
+            ]
+          },
+          {
+            "phase": "Spartan",
+            "exercises": [
+              "Band row",
+              "Band press",
+              "Pull through"
+            ]
+          },
+          {
+            "phase": "2 x 15",
+            "exercises": [
+              "Band drag curl",
+              "Band kickback",
+              "Box jump sqats"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-11-10": [
+      {
+        "date": "2025-11-10",
+        "filename": "revision_110188_2025-11-10_15-40-57.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Band h. Bridge",
+              "Band p. Squat",
+              "Band hydrant"
+            ]
+          },
+          {
+            "phase": "Complex 5x5",
+            "exercises": [
+              "Rdl",
+              "High pull",
+              "1 \u00bd squat",
+              "Hang clean"
+            ]
+          },
+          {
+            "phase": "3x10",
+            "exercises": [
+              "Alt box ch press",
+              "Single Hip thurst"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Kb curl",
+              "Tricep plank",
+              "Butterfly bridge"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-11-12": [
+      {
+        "date": "2025-11-12",
+        "filename": "revision_110197_2025-11-12_15-56-45.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Slider knee tuck",
+              "Obliques L",
+              "Obliques R",
+              "See saw"
+            ]
+          },
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Band 45 jack",
+              "Band f/b jack",
+              "Band hydrant",
+              "Band kickback"
+            ]
+          },
+          {
+            "phase": "Ladder 2 to 6",
+            "exercises": [
+              "Db push up row",
+              "Kb deadlift to high pull"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Bulgarians l/r",
+              "Band straight arm lat pull",
+              "Db bicep curl"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Slider leg curl",
+              "Band chest press",
+              "Db kickbacks"
+            ]
+          },
+          {
+            "phase": "Chipper 20/15/10",
+            "exercises": [
+              "Drop squat",
+              "Double crunch"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-11-17": [
+      {
+        "date": "2025-11-17",
+        "filename": "revision_110304_2025-11-17_16-02-05.txt",
+        "phases": [
+          {
+            "phase": "25/10x3",
+            "exercises": [
+              "Db ab march",
+              "Band pallof press L",
+              "Band pallof press R"
+            ]
+          },
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "Band squat",
+              "Band march",
+              "Band hydrant"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Band piston row 40",
+              "Pull thru 25",
+              "Band punches 40",
+              "Heels elev squat 15"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Drag curl",
+              "Kick back",
+              "Single leg bridge pulse"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-11-19": [
+      {
+        "date": "2025-11-19",
+        "filename": "revision_110384_2025-11-19_16-16-41.txt",
+        "phases": [
+          {
+            "phase": "25/10x3",
+            "exercises": [
+              "Plank dip",
+              "Side plank p. L",
+              "Side plank p. R"
+            ]
+          },
+          {
+            "phase": "25/10x3",
+            "exercises": [
+              "Butterfly pump",
+              "Single bridge l",
+              "Single bridge r",
+              "Get ups 5 min"
+            ]
+          },
+          {
+            "phase": "3x12",
+            "exercises": [
+              "Db one arm row",
+              "Kb sumo dl",
+              "Butterfly sit up"
+            ]
+          },
+          {
+            "phase": "3x12",
+            "exercises": [
+              "Db floor press",
+              "Wall sit shoulder glide",
+              "Leg lift"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-11-21": [
+      {
+        "date": "2025-11-21",
+        "filename": "revision_110458_2025-11-21_16-08-32.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Heels to heav",
+              "Flutter",
+              "Coffin",
+              "Bikes"
+            ]
+          },
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Forward Lunge",
+              "R. lunge",
+              "L. lunge L",
+              "L. lunge R"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Kb swing 20",
+              "Db L sit 20",
+              "Kb clean 10",
+              "Db push press"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Press bridge",
+              "Staggered Rdl to row"
+            ]
+          },
+          {
+            "phase": "60 sec.",
+            "exercises": [
+              "Wall sit sh glide",
+              "Sh tap dd toe touch"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-11-24": [
+      {
+        "date": "2025-11-24",
+        "filename": "revision_110460_2025-11-24_16-01-33.txt",
+        "phases": [
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "One arm row",
+              "Rdl",
+              "Strict press"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Heels elev squat",
+              "Band drag curl",
+              "Db lying tricep",
+              "Man maker",
+              "Stretch"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-12-03": [
+      {
+        "date": "2025-12-03",
+        "filename": "revision_110462_2025-12-03_07-01-10.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Toe touch",
+              "M.c.",
+              "Russian twist",
+              "Mod v up"
+            ]
+          },
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Band seal",
+              "Band squat",
+              "Band kickback",
+              "Band bridge"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Db thruster 20",
+              "Band skiers 30",
+              "Kb swing 20",
+              "Band punches 50"
+            ]
+          },
+          {
+            "phase": "2 x 12",
+            "exercises": [
+              "Band drag curl",
+              "Band o.h. Tricep",
+              "Leg curl"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2025-12-03",
+        "filename": "revision_110487_2025-12-03_16-14-29.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Basic crunch",
+              "M.c.",
+              "Russian twist",
+              "Reverse crunch"
+            ]
+          },
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Band seal",
+              "Band squat",
+              "Band kickback",
+              "Band bridge"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Db thruster 20",
+              "Band skiers 30",
+              "Kb swing 20",
+              "Band punches 50"
+            ]
+          },
+          {
+            "phase": "2 x 12",
+            "exercises": [
+              "Band drag curl",
+              "Band o.h. Tricep",
+              "Leg curl"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-12-05": [
+      {
+        "date": "2025-12-05",
+        "filename": "revision_110510_2025-12-05_15-54-29.txt",
+        "phases": [
+          {
+            "phase": "25/10x3",
+            "exercises": [
+              "Plank dip",
+              "Oblique L",
+              "Oblique R"
+            ]
+          },
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Step out lunge",
+              "R. lunge",
+              "Curtsy L",
+              "Curtsy R"
+            ]
+          },
+          {
+            "phase": "3x12",
+            "exercises": [
+              "Band face pull",
+              "Sumo d.l.",
+              "Butterfly sit up"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Db tricep floor press",
+              "Heels elev squat",
+              "Db hammer curl"
+            ]
+          },
+          {
+            "phase": "60 sec x 1",
+            "exercises": [
+              "Wall sit shoulder glide",
+              "Thoracic mobility L"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-12-08": [
+      {
+        "date": "2025-12-08",
+        "filename": "revision_110564_2025-12-08_16-18-14.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Ss left",
+              "Ss right",
+              "Wide out drops",
+              "High knees"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Band chest flye",
+              "Band bridge lat pull",
+              "Stag. rdl"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Band seated row",
+              "Pull thru",
+              "Db o.h. tricep"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-12-10": [
+      {
+        "date": "2025-12-10",
+        "filename": "revision_110574_2025-12-10_16-02-45.txt",
+        "phases": [
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "Basic crunch",
+              "Penguins",
+              "Feet over kb"
+            ]
+          },
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Band f/b jack",
+              "Band hydrant",
+              "Band seal",
+              "Band jump sq"
+            ]
+          },
+          {
+            "phase": "60/40/30 (15 off)",
+            "exercises": [
+              "Db goblet squat",
+              "Band swim",
+              "Db sumo dl",
+              "Band Punch",
+              "Dd toe touch"
+            ]
+          },
+          {
+            "phase": "2 x 15",
+            "exercises": [
+              "Band curl",
+              "Band kickback",
+              "Slider knee tuck"
+            ]
+          }
+        ]
+      }
+    ],
+    "2025-12-24": [
+      {
+        "date": "2025-12-24",
+        "filename": "revision_110719_2025-12-24_16-00-43.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Plank tap",
+              "Dead bug L",
+              "Dead bug R",
+              "Bike crunch"
+            ]
+          },
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Step out lunge L",
+              "Step out lunge R",
+              "R lunge L",
+              "R lunge R"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Single band row",
+              "Ss curl L/R",
+              "Slider leg curl"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Single band chest press",
+              "Bridge tricep extension",
+              "Calf raise"
+            ]
+          },
+          {
+            "phase": "30/30/30",
+            "exercises": [
+              "Drop squat",
+              "Flutter",
+              "swims"
+            ]
+          }
+        ]
+      }
+    ],
+    "2026-01-05": [
+      {
+        "date": "2026-01-05",
+        "filename": "revision_110770_2026-01-05_16-01-20.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Russian twist",
+              "Ab circles L",
+              "Ab circles R",
+              "Butterfly sit up"
+            ]
+          },
+          {
+            "phase": "3 min ramp",
+            "exercises": [
+              "M.c. 10",
+              "Plank jack 10",
+              "Wide outs 10"
+            ]
+          },
+          {
+            "phase": "Spartan",
+            "exercises": [
+              "Seated band row",
+              "Db \u00be squats",
+              "Band chest press"
+            ]
+          },
+          {
+            "phase": "3x8",
+            "exercises": [
+              "1 \u00bd hip thrust",
+              "Single bridge to chest press",
+              "Db hammer curl",
+              "finisher"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-01-05",
+        "filename": "revision_110790_2026-01-05_16-39-31.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Russian twist",
+              "Ab circles L",
+              "Ab circles R",
+              "Butterfly sit up"
+            ]
+          },
+          {
+            "phase": "3 min ramp",
+            "exercises": [
+              "M.c. 10",
+              "Plank jack 10",
+              "Wide outs 10"
+            ]
+          },
+          {
+            "phase": "Spartan",
+            "exercises": [
+              "Seated band row",
+              "Db \u00be squats",
+              "Band chest press"
+            ]
+          },
+          {
+            "phase": "3x8",
+            "exercises": [
+              "1 \u00bd hip thrust",
+              "Band pressdown",
+              "Db hammer curl",
+              "finisher"
+            ]
+          }
+        ]
+      }
+    ],
+    "2026-01-07": [
+      {
+        "date": "2026-01-07",
+        "filename": "revision_110888_2026-01-07_16-13-37.txt",
+        "phases": [
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "3 way crunch",
+              "L sit",
+              "Alt superman"
+            ]
+          },
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "Butterfly pump",
+              "Single leg hip bridge"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Band piston row 50",
+              "Kb swing 20",
+              "Band punches 50",
+              "Heels elev squat 15"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Drag curl",
+              "Kick back",
+              "Easy leg curls"
+            ]
+          }
+        ]
+      }
+    ],
     "2026-01-09": [
       {
         "date": "2026-01-09",
@@ -23909,6 +27475,42 @@ const exerciseData = {
         ]
       }
     ],
+    "2026-01-12": [
+      {
+        "date": "2026-01-12",
+        "filename": "revision_110971_2026-01-12_16-01-20.txt",
+        "phases": [
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Step out lunge",
+              "Rev lunge",
+              "Lat. step L",
+              "Lat. step R"
+            ]
+          },
+          {
+            "phase": "Ladder",
+            "exercises": [
+              "Kb swing",
+              "Band chest flye",
+              "Knee tuck"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Db bent row",
+              "Single press bridge",
+              "Leg curl",
+              "21s",
+              "Band curl",
+              "Band kickback"
+            ]
+          }
+        ]
+      }
+    ],
     "2026-01-16": [
       {
         "date": "2026-01-16",
@@ -23917,9 +27519,9 @@ const exerciseData = {
           {
             "phase": "3 x 10",
             "exercises": [
-              "Leg lifts",
+              "Leg lift",
               "Side plank clams L/R",
-              "Pointers"
+              "Pointer"
             ]
           },
           {
@@ -24116,7 +27718,7 @@ const exerciseData = {
           {
             "phase": "3 x 12",
             "exercises": [
-              "Band curls",
+              "Band curl",
               "Band kick back",
               "Bw calf raise"
             ]
@@ -24216,7 +27818,7 @@ const exerciseData = {
             "exercises": [
               "Ab rev. crunch",
               "Bikes",
-              "Pointers",
+              "Pointer",
               "Band bridge march",
               "Band hydrant",
               "Band kickback"
@@ -24492,7 +28094,7 @@ const exerciseData = {
               "Band swim",
               "Kb elev squat",
               "Band Punch",
-              "L sits"
+              "L sit"
             ]
           },
           {
@@ -25784,7 +29386,7 @@ const exerciseData = {
           {
             "phase": "2 x 30",
             "exercises": [
-              "M.c",
+              "M.c.",
               "Bw rus twist",
               "Bikes",
               "Leg lift"
@@ -26149,7 +29751,7 @@ const exerciseData = {
           {
             "phase": "Tabata",
             "exercises": [
-              "M.c",
+              "M.c.",
               "Wide outs",
               "Sh tap",
               "Flutter"
@@ -26187,7 +29789,7 @@ const exerciseData = {
             "phase": "25/10x3",
             "exercises": [
               "Star sit up",
-              "atwp",
+              "Atwp",
               "Ramp 3:30",
               "M.c. 20",
               "Speed skat 10",
@@ -26227,7 +29829,7 @@ const exerciseData = {
             "exercises": [
               "Leg circles L",
               "Leg circles R",
-              "atwp",
+              "Atwp",
               "Ramp 3:30",
               "M.c. 20",
               "Speed skate 10",
@@ -26979,7 +30581,7 @@ const exerciseData = {
               "Kb swing",
               "V up",
               "Band Skiers",
-              "Leg lifts"
+              "Leg lift"
             ]
           },
           {
@@ -27028,7 +30630,7 @@ const exerciseData = {
             "exercises": [
               "Lunge squat lunge",
               "Push up knee tuck",
-              "atwp"
+              "Atwp"
             ]
           },
           {
@@ -27064,7 +30666,7 @@ const exerciseData = {
             "phase": "3 min ramp",
             "exercises": [
               "Wide drops",
-              "M.c",
+              "M.c.",
               "R. lunge",
               "Sh. taps"
             ]
@@ -27243,6 +30845,211 @@ const exerciseData = {
               "Band pull thru",
               "Man maker",
               "Stretch"
+            ]
+          }
+        ]
+      }
+    ],
+    "2026-11-05": [
+      {
+        "date": "2026-11-05",
+        "filename": "revision_114001_2026-11-05_07-44-32.txt",
+        "phases": [
+          {
+            "phase": "Abs 3 x 10",
+            "exercises": [
+              "Criss cross leg lifts",
+              "Side plank clams L/R",
+              "Pointer"
+            ]
+          },
+          {
+            "phase": "3 min ramp 10 reps",
+            "exercises": [
+              "Db drop squat",
+              "Shoulder tap",
+              "Dd toe touch"
+            ]
+          },
+          {
+            "phase": "3 x 12",
+            "exercises": [
+              "Incline bench",
+              "Db sumos",
+              "Db one arm row",
+              "Ss arnold press"
+            ]
+          },
+          {
+            "phase": "Finisher",
+            "exercises": [
+              "Db compex",
+              "8 reps x 4",
+              "Db rdl",
+              "Db s. Rows",
+              "Db squat"
+            ]
+          }
+        ]
+      }
+    ],
+    "2026-11-06": [
+      {
+        "date": "2026-11-06",
+        "filename": "revision_114015_2026-11-06_02-48-55.txt",
+        "phases": [
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "Band squat",
+              "Band lateral taps"
+            ]
+          },
+          {
+            "phase": "40/15x2",
+            "exercises": [
+              "Band bridge lat pull",
+              "Alt floor press",
+              "Butterfly sit up"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Bulgarian Split Squat",
+              "Single leg curl",
+              "Single calf raise"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Db tricep ext",
+              "Db curl",
+              "Box jump squat"
+            ]
+          }
+        ]
+      },
+      {
+        "date": "2026-11-06",
+        "filename": "revision_114044_2026-11-06_16-19-27.txt",
+        "phases": [
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "Band squat",
+              "Band plank jack"
+            ]
+          },
+          {
+            "phase": "40/15x2",
+            "exercises": [
+              "Band bridge lat pull",
+              "Alt floor press",
+              "Ab mat butterfly sit up"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Bulgarian Split Squat",
+              "Single leg curl",
+              "Single calf raise"
+            ]
+          },
+          {
+            "phase": "3 x 10",
+            "exercises": [
+              "Db tricep ext",
+              "Db curl",
+              "Box jump squat"
+            ]
+          }
+        ]
+      }
+    ],
+    "2026-11-11": [
+      {
+        "date": "2026-11-11",
+        "filename": "revision_114047_2026-11-11_18-58-23.txt",
+        "phases": [
+          {
+            "phase": "25/10x3",
+            "exercises": [
+              "Plank hip dips",
+              "Star crunch",
+              "Superman hold"
+            ]
+          },
+          {
+            "phase": "25/10x3",
+            "exercises": [
+              "f/b lunge l",
+              "f/b lunge r",
+              "Static marches"
+            ]
+          },
+          {
+            "phase": "Emom",
+            "exercises": [
+              "Drop squat 30",
+              "V crunch 30",
+              "Kb swing 20",
+              "Feet over kb 20"
+            ]
+          },
+          {
+            "phase": "Ladder 5 up (5min)",
+            "exercises": [
+              "Push up",
+              "Db dead/hip pull"
+            ]
+          },
+          {
+            "phase": "stretch",
+            "exercises": []
+          }
+        ]
+      }
+    ],
+    "2026-12-09": [
+      {
+        "date": "2026-12-09",
+        "filename": "revision_114077_2026-12-09_16-36-04.txt",
+        "phases": [
+          {
+            "phase": "30/10x3",
+            "exercises": [
+              "Basic crunch",
+              "Penguins",
+              "Feet over kb"
+            ]
+          },
+          {
+            "phase": "Tabata",
+            "exercises": [
+              "Band f/b jack",
+              "Band hydrant",
+              "Band seal",
+              "Band jump sq"
+            ]
+          },
+          {
+            "phase": "60/40/30 (15 off)",
+            "exercises": [
+              "Db goblet squat",
+              "Band swim",
+              "Db sumo dl",
+              "Dd sh tap dd toe touch"
+            ]
+          },
+          {
+            "phase": "2 x 15",
+            "exercises": [
+              "Band curl",
+              "Band kickback",
+              "Slider knee tuck"
             ]
           }
         ]
@@ -27760,7 +31567,7 @@ const exerciseData = {
             "phase": "Tabata",
             "exercises": [
               "Drop squat",
-              "M.c",
+              "M.c.",
               "Runner lunge",
               "Sh tap",
               "Db complex"
@@ -28984,7 +32791,7 @@ const exerciseData = {
         {
           "phase": "Tabata",
           "exercises": [
-            "M.c",
+            "M.c.",
             "Plank hip tap",
             "Heels to heaven",
             "Superman hold"
@@ -29020,7 +32827,7 @@ const exerciseData = {
         {
           "phase": "Tabata",
           "exercises": [
-            "M.c",
+            "M.c.",
             "Plank hip tap",
             "Heels to heaven",
             "Superman hold"
@@ -29048,7 +32855,7 @@ const exerciseData = {
           "phase": "3x10",
           "exercises": [
             "Db curl",
-            "Db o.h. Tricep",
+            "Db o.h. tricep",
             "Stag. rdl"
           ]
         }
@@ -29198,7 +33005,7 @@ const exerciseData = {
           "exercises": [
             "Bulgarian Split Squat",
             "One arm row",
-            "Db o.h. Tricep"
+            "Db o.h. tricep"
           ]
         },
         {
@@ -29556,7 +33363,7 @@ const exerciseData = {
           "phase": "2 x 12",
           "exercises": [
             "Band curl",
-            "Band kickbacks"
+            "Band kickback"
           ]
         }
       ]
@@ -29593,7 +33400,7 @@ const exerciseData = {
           "phase": "3 x 12",
           "exercises": [
             "Band curl",
-            "Band kickbacks",
+            "Band kickback",
             "Slider curls"
           ]
         }
@@ -30752,7 +34559,7 @@ const exerciseData = {
           "exercises": [
             "Ab mat coffin",
             "Plank tap",
-            "Pointers"
+            "Pointer"
           ]
         },
         {
@@ -31014,7 +34821,7 @@ const exerciseData = {
         {
           "phase": "Tabata",
           "exercises": [
-            "f/b lunge L",
+            "f/b lunge l",
             "f/b lunge r",
             "Curtsy L",
             "Cursty R"
@@ -31193,7 +35000,7 @@ const exerciseData = {
           "exercises": [
             "Wide outs",
             "f/b lunge r",
-            "f/b lunge L",
+            "f/b lunge l",
             "High knees",
             "Get ups"
           ]
@@ -31400,7 +35207,7 @@ const exerciseData = {
           "exercises": [
             "Criss cross leg lifts",
             "Side plank clams L/R",
-            "Pointers"
+            "Pointer"
           ]
         },
         {
@@ -31930,7 +35737,7 @@ const exerciseData = {
           "exercises": [
             "Band seated row",
             "Pull thru",
-            "Db o.h. Tricep"
+            "Db o.h. tricep"
           ]
         }
       ]
@@ -32202,7 +36009,7 @@ const exerciseData = {
             "Leg flutters",
             "Basic crunch",
             "Shoulder tap",
-            "Pointers",
+            "Pointer",
             "Band bridge",
             "Band hydrant",
             "Band kickback"
@@ -32407,7 +36214,7 @@ const exerciseData = {
           "exercises": [
             "Ab mat coffin",
             "Plank tap",
-            "Pointers"
+            "Pointer"
           ]
         },
         {
@@ -33154,6 +36961,1023 @@ const exerciseData = {
       ]
     },
     {
+      "date": "2025-10-03",
+      "filename": "revision_109640_2025-10-03_14-55-46.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Leg circle L",
+            "Leg circle R",
+            "Side plank Reach L"
+          ]
+        },
+        {
+          "phase": "Chipper 20/15/10",
+          "exercises": [
+            "Drop squat",
+            "M.c.",
+            "Butterfly pump"
+          ]
+        },
+        {
+          "phase": "Complex 4x8",
+          "exercises": [
+            "Rdl",
+            "Thruster",
+            "Renegade row",
+            "Plank tricep extension"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Db curl",
+            "Db tricep ext",
+            "Single hip thrust"
+          ]
+        },
+        {
+          "phase": "Mobility",
+          "exercises": []
+        }
+      ]
+    },
+    {
+      "date": "2025-10-06",
+      "filename": "revision_109641_2025-10-06_14-49-14.txt",
+      "phases": [
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "Dead bug",
+            "Atwp",
+            "Lunge squat lunge"
+          ]
+        },
+        {
+          "phase": "Ladder 1 to 5",
+          "exercises": [
+            "2 part get up"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Bulgarian curl",
+            "Renegade row",
+            "Db tricep ext"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Db side lateral",
+            "Kb swing",
+            "L sit abs"
+          ]
+        },
+        {
+          "phase": "60 sec.",
+          "exercises": []
+        }
+      ]
+    },
+    {
+      "date": "2025-10-08",
+      "filename": "revision_109643_2025-10-08_14-53-35.txt",
+      "phases": [
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "2 part get up L",
+            "2 part get up R"
+          ]
+        },
+        {
+          "phase": "3 min ramp",
+          "exercises": [
+            "Wide drops 10",
+            "Cross m.c. 20",
+            "Sh. tap 20"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Db alt thruster 20",
+            "Renegade row 16",
+            "Kb swing 20",
+            "Band punches 50"
+          ]
+        },
+        {
+          "phase": "3x8",
+          "exercises": [
+            "R. lunge curtsy",
+            "Alt curl press"
+          ]
+        },
+        {
+          "phase": "60/15x1",
+          "exercises": [
+            "Wall sit curl",
+            "Plank up",
+            "Lunge squat lunge"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-10-08",
+      "filename": "revision_109676_2025-10-08_14-59-43.txt",
+      "phases": [
+        {
+          "phase": "40/10x3",
+          "exercises": [
+            "2 part get up L",
+            "2 part get up R"
+          ]
+        },
+        {
+          "phase": "3 min ramp",
+          "exercises": [
+            "Wide outs 10",
+            "Cross m.c. 20",
+            "Sh. tap 20"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Db alt thruster 20",
+            "Band swims 30",
+            "Kb swing 20",
+            "Band punches 50"
+          ]
+        },
+        {
+          "phase": "3x8",
+          "exercises": [
+            "R. lunge curtsy",
+            "Alt curl press"
+          ]
+        },
+        {
+          "phase": "60/15x1",
+          "exercises": [
+            "Wall sit",
+            "Plank up",
+            "Lunge squat lunge"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-10-15",
+      "filename": "revision_109700_2025-10-15_14-37-07.txt",
+      "phases": [
+        {
+          "phase": "Tabata abs",
+          "exercises": [
+            "Basic crunch",
+            "Circles left",
+            "Circles right",
+            "V up"
+          ]
+        },
+        {
+          "phase": "Tabata legs",
+          "exercises": [
+            "Squat pulse",
+            "Split sq right",
+            "Split sq left",
+            "Drop squat"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Sumo dlhp 15",
+            "Plank up 10",
+            "Squat arnold 15",
+            "Sh tap ddtt 10"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Plank row l/r",
+            "Single LHT l/r",
+            "Feet over db l/r"
+          ]
+        },
+        {
+          "phase": "Finisher",
+          "exercises": []
+        }
+      ]
+    },
+    {
+      "date": "2025-10-15",
+      "filename": "revision_109752_2025-10-15_15-00-02.txt",
+      "phases": [
+        {
+          "phase": "Tabata abs",
+          "exercises": [
+            "Basic crunch",
+            "Circles left",
+            "Circles right",
+            "V up"
+          ]
+        },
+        {
+          "phase": "Tabata legs",
+          "exercises": [
+            "Squat pulse",
+            "Split sq right",
+            "Split sq left",
+            "Drop squat"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Sumo dlhp 15",
+            "B. chest press 20",
+            "\u00be squats 20",
+            "Sh tap ddtt 10"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Plank row l/r",
+            "Single LHT l/r",
+            "Feet over db l/r"
+          ]
+        },
+        {
+          "phase": "Finisher",
+          "exercises": []
+        }
+      ]
+    },
+    {
+      "date": "2025-10-17",
+      "filename": "revision_109796_2025-10-17_15-01-36.txt",
+      "phases": [
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "Ab mat coffin",
+            "Plank tap",
+            "Pointer"
+          ]
+        },
+        {
+          "phase": "40/15x2",
+          "exercises": [
+            "Band squat row",
+            "Cross chest press",
+            "Ab mat butterfly sit up"
+          ]
+        },
+        {
+          "phase": "40/15x2",
+          "exercises": [
+            "Band face pull",
+            "Bridge chest press",
+            "Thoracic mob"
+          ]
+        },
+        {
+          "phase": "40x15x2",
+          "exercises": [
+            "1.5 hip thrust L",
+            "1.5 hip thrust R",
+            "Hip flexor mob L/R",
+            "Arm finisher"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-10-17",
+      "filename": "revision_109809_2025-10-17_15-37-26.txt",
+      "phases": [
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "Ab mat coffin",
+            "Plank tap",
+            "Pointer"
+          ]
+        },
+        {
+          "phase": "40/15x2",
+          "exercises": [
+            "Band squat row",
+            "Cross chest press",
+            "Ab mat butterfly sit up"
+          ]
+        },
+        {
+          "phase": "40/15x2",
+          "exercises": [
+            "Band face pull",
+            "Bridge chest press",
+            "Thoracic mob"
+          ]
+        },
+        {
+          "phase": "40x15x2",
+          "exercises": [
+            "Db rdl",
+            "Band curl",
+            "Hip flexor mob L/R",
+            "Arm finisher"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-10-31",
+      "filename": "revision_109933_2025-10-31_14-59-43.txt",
+      "phases": [
+        {
+          "phase": "3x8",
+          "exercises": [
+            "Db step ups",
+            "Plank lat row",
+            "1 \u00bd RDL"
+          ]
+        },
+        {
+          "phase": "3x8",
+          "exercises": [
+            "Rev. lunge to curtsy",
+            "Push up",
+            "Db pullover"
+          ]
+        },
+        {
+          "phase": "2x15",
+          "exercises": [
+            "Wall sit curl",
+            "Db kickbacks",
+            "Calf raise"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-11-05",
+      "filename": "revision_110168_2025-11-05_16-00-19.txt",
+      "phases": [
+        {
+          "phase": "25/10x3",
+          "exercises": [
+            "Leg lift",
+            "Flutter",
+            "Toe touch",
+            "Cross flutters"
+          ]
+        },
+        {
+          "phase": "25/10x3",
+          "exercises": [
+            "Band single bridge L",
+            "Abduction",
+            "Bridge R"
+          ]
+        },
+        {
+          "phase": "Spartan",
+          "exercises": [
+            "Band row",
+            "Band press",
+            "Pull through"
+          ]
+        },
+        {
+          "phase": "2 x 15",
+          "exercises": [
+            "Band drag curl",
+            "Band kickback",
+            "Box jump sqats"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-11-10",
+      "filename": "revision_110188_2025-11-10_15-40-57.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Band h. Bridge",
+            "Band p. Squat",
+            "Band hydrant"
+          ]
+        },
+        {
+          "phase": "Complex 5x5",
+          "exercises": [
+            "Rdl",
+            "High pull",
+            "1 \u00bd squat",
+            "Hang clean"
+          ]
+        },
+        {
+          "phase": "3x10",
+          "exercises": [
+            "Alt box ch press",
+            "Single Hip thurst"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Kb curl",
+            "Tricep plank",
+            "Butterfly bridge"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-11-12",
+      "filename": "revision_110197_2025-11-12_15-56-45.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Slider knee tuck",
+            "Obliques L",
+            "Obliques R",
+            "See saw"
+          ]
+        },
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Band 45 jack",
+            "Band f/b jack",
+            "Band hydrant",
+            "Band kickback"
+          ]
+        },
+        {
+          "phase": "Ladder 2 to 6",
+          "exercises": [
+            "Db push up row",
+            "Kb deadlift to high pull"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Bulgarians l/r",
+            "Band straight arm lat pull",
+            "Db bicep curl"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Slider leg curl",
+            "Band chest press",
+            "Db kickbacks"
+          ]
+        },
+        {
+          "phase": "Chipper 20/15/10",
+          "exercises": [
+            "Drop squat",
+            "Double crunch"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-11-17",
+      "filename": "revision_110304_2025-11-17_16-02-05.txt",
+      "phases": [
+        {
+          "phase": "25/10x3",
+          "exercises": [
+            "Db ab march",
+            "Band pallof press L",
+            "Band pallof press R"
+          ]
+        },
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "Band squat",
+            "Band march",
+            "Band hydrant"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Band piston row 40",
+            "Pull thru 25",
+            "Band punches 40",
+            "Heels elev squat 15"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Drag curl",
+            "Kick back",
+            "Single leg bridge pulse"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-11-19",
+      "filename": "revision_110384_2025-11-19_16-16-41.txt",
+      "phases": [
+        {
+          "phase": "25/10x3",
+          "exercises": [
+            "Plank dip",
+            "Side plank p. L",
+            "Side plank p. R"
+          ]
+        },
+        {
+          "phase": "25/10x3",
+          "exercises": [
+            "Butterfly pump",
+            "Single bridge l",
+            "Single bridge r",
+            "Get ups 5 min"
+          ]
+        },
+        {
+          "phase": "3x12",
+          "exercises": [
+            "Db one arm row",
+            "Kb sumo dl",
+            "Butterfly sit up"
+          ]
+        },
+        {
+          "phase": "3x12",
+          "exercises": [
+            "Db floor press",
+            "Wall sit shoulder glide",
+            "Leg lift"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-11-21",
+      "filename": "revision_110458_2025-11-21_16-08-32.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Heels to heav",
+            "Flutter",
+            "Coffin",
+            "Bikes"
+          ]
+        },
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Forward Lunge",
+            "R. lunge",
+            "L. lunge L",
+            "L. lunge R"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Kb swing 20",
+            "Db L sit 20",
+            "Kb clean 10",
+            "Db push press"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Press bridge",
+            "Staggered Rdl to row"
+          ]
+        },
+        {
+          "phase": "60 sec.",
+          "exercises": [
+            "Wall sit sh glide",
+            "Sh tap dd toe touch"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-11-24",
+      "filename": "revision_110460_2025-11-24_16-01-33.txt",
+      "phases": [
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "One arm row",
+            "Rdl",
+            "Strict press"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Heels elev squat",
+            "Band drag curl",
+            "Db lying tricep",
+            "Man maker",
+            "Stretch"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-12-03",
+      "filename": "revision_110462_2025-12-03_07-01-10.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Toe touch",
+            "M.c.",
+            "Russian twist",
+            "Mod v up"
+          ]
+        },
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Band seal",
+            "Band squat",
+            "Band kickback",
+            "Band bridge"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Db thruster 20",
+            "Band skiers 30",
+            "Kb swing 20",
+            "Band punches 50"
+          ]
+        },
+        {
+          "phase": "2 x 12",
+          "exercises": [
+            "Band drag curl",
+            "Band o.h. Tricep",
+            "Leg curl"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-12-03",
+      "filename": "revision_110487_2025-12-03_16-14-29.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Basic crunch",
+            "M.c.",
+            "Russian twist",
+            "Reverse crunch"
+          ]
+        },
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Band seal",
+            "Band squat",
+            "Band kickback",
+            "Band bridge"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Db thruster 20",
+            "Band skiers 30",
+            "Kb swing 20",
+            "Band punches 50"
+          ]
+        },
+        {
+          "phase": "2 x 12",
+          "exercises": [
+            "Band drag curl",
+            "Band o.h. Tricep",
+            "Leg curl"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-12-05",
+      "filename": "revision_110510_2025-12-05_15-54-29.txt",
+      "phases": [
+        {
+          "phase": "25/10x3",
+          "exercises": [
+            "Plank dip",
+            "Oblique L",
+            "Oblique R"
+          ]
+        },
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Step out lunge",
+            "R. lunge",
+            "Curtsy L",
+            "Curtsy R"
+          ]
+        },
+        {
+          "phase": "3x12",
+          "exercises": [
+            "Band face pull",
+            "Sumo d.l.",
+            "Butterfly sit up"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Db tricep floor press",
+            "Heels elev squat",
+            "Db hammer curl"
+          ]
+        },
+        {
+          "phase": "60 sec x 1",
+          "exercises": [
+            "Wall sit shoulder glide",
+            "Thoracic mobility L"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-12-08",
+      "filename": "revision_110564_2025-12-08_16-18-14.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Ss left",
+            "Ss right",
+            "Wide out drops",
+            "High knees"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Band chest flye",
+            "Band bridge lat pull",
+            "Stag. rdl"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Band seated row",
+            "Pull thru",
+            "Db o.h. tricep"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-12-10",
+      "filename": "revision_110574_2025-12-10_16-02-45.txt",
+      "phases": [
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "Basic crunch",
+            "Penguins",
+            "Feet over kb"
+          ]
+        },
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Band f/b jack",
+            "Band hydrant",
+            "Band seal",
+            "Band jump sq"
+          ]
+        },
+        {
+          "phase": "60/40/30 (15 off)",
+          "exercises": [
+            "Db goblet squat",
+            "Band swim",
+            "Db sumo dl",
+            "Band Punch",
+            "Dd toe touch"
+          ]
+        },
+        {
+          "phase": "2 x 15",
+          "exercises": [
+            "Band curl",
+            "Band kickback",
+            "Slider knee tuck"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-12-24",
+      "filename": "revision_110719_2025-12-24_16-00-43.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Plank tap",
+            "Dead bug L",
+            "Dead bug R",
+            "Bike crunch"
+          ]
+        },
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Step out lunge L",
+            "Step out lunge R",
+            "R lunge L",
+            "R lunge R"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Single band row",
+            "Ss curl L/R",
+            "Slider leg curl"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Single band chest press",
+            "Bridge tricep extension",
+            "Calf raise"
+          ]
+        },
+        {
+          "phase": "30/30/30",
+          "exercises": [
+            "Drop squat",
+            "Flutter",
+            "swims"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-01-05",
+      "filename": "revision_110770_2026-01-05_16-01-20.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Russian twist",
+            "Ab circles L",
+            "Ab circles R",
+            "Butterfly sit up"
+          ]
+        },
+        {
+          "phase": "3 min ramp",
+          "exercises": [
+            "M.c. 10",
+            "Plank jack 10",
+            "Wide outs 10"
+          ]
+        },
+        {
+          "phase": "Spartan",
+          "exercises": [
+            "Seated band row",
+            "Db \u00be squats",
+            "Band chest press"
+          ]
+        },
+        {
+          "phase": "3x8",
+          "exercises": [
+            "1 \u00bd hip thrust",
+            "Single bridge to chest press",
+            "Db hammer curl",
+            "finisher"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-01-05",
+      "filename": "revision_110790_2026-01-05_16-39-31.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Russian twist",
+            "Ab circles L",
+            "Ab circles R",
+            "Butterfly sit up"
+          ]
+        },
+        {
+          "phase": "3 min ramp",
+          "exercises": [
+            "M.c. 10",
+            "Plank jack 10",
+            "Wide outs 10"
+          ]
+        },
+        {
+          "phase": "Spartan",
+          "exercises": [
+            "Seated band row",
+            "Db \u00be squats",
+            "Band chest press"
+          ]
+        },
+        {
+          "phase": "3x8",
+          "exercises": [
+            "1 \u00bd hip thrust",
+            "Band pressdown",
+            "Db hammer curl",
+            "finisher"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-01-07",
+      "filename": "revision_110888_2026-01-07_16-13-37.txt",
+      "phases": [
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "3 way crunch",
+            "L sit",
+            "Alt superman"
+          ]
+        },
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "Butterfly pump",
+            "Single leg hip bridge"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Band piston row 50",
+            "Kb swing 20",
+            "Band punches 50",
+            "Heels elev squat 15"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Drag curl",
+            "Kick back",
+            "Easy leg curls"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-01-09",
       "filename": "revision_110962_2026-01-09_16-02-57.txt",
       "phases": [
@@ -33191,15 +38015,49 @@ const exerciseData = {
       ]
     },
     {
+      "date": "2026-01-12",
+      "filename": "revision_110971_2026-01-12_16-01-20.txt",
+      "phases": [
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Step out lunge",
+            "Rev lunge",
+            "Lat. step L",
+            "Lat. step R"
+          ]
+        },
+        {
+          "phase": "Ladder",
+          "exercises": [
+            "Kb swing",
+            "Band chest flye",
+            "Knee tuck"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Db bent row",
+            "Single press bridge",
+            "Leg curl",
+            "21s",
+            "Band curl",
+            "Band kickback"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-01-16",
       "filename": "revision_111099_2026-01-16_16-41-06.txt",
       "phases": [
         {
           "phase": "3 x 10",
           "exercises": [
-            "Leg lifts",
+            "Leg lift",
             "Side plank clams L/R",
-            "Pointers"
+            "Pointer"
           ]
         },
         {
@@ -33388,7 +38246,7 @@ const exerciseData = {
         {
           "phase": "3 x 12",
           "exercises": [
-            "Band curls",
+            "Band curl",
             "Band kick back",
             "Bw calf raise"
           ]
@@ -33484,7 +38342,7 @@ const exerciseData = {
           "exercises": [
             "Ab rev. crunch",
             "Bikes",
-            "Pointers",
+            "Pointer",
             "Band bridge march",
             "Band hydrant",
             "Band kickback"
@@ -33748,7 +38606,7 @@ const exerciseData = {
             "Band swim",
             "Kb elev squat",
             "Band Punch",
-            "L sits"
+            "L sit"
           ]
         },
         {
@@ -34988,7 +39846,7 @@ const exerciseData = {
         {
           "phase": "2 x 30",
           "exercises": [
-            "M.c",
+            "M.c.",
             "Bw rus twist",
             "Bikes",
             "Leg lift"
@@ -35339,7 +40197,7 @@ const exerciseData = {
         {
           "phase": "Tabata",
           "exercises": [
-            "M.c",
+            "M.c.",
             "Wide outs",
             "Sh tap",
             "Flutter"
@@ -35375,7 +40233,7 @@ const exerciseData = {
           "phase": "25/10x3",
           "exercises": [
             "Star sit up",
-            "atwp",
+            "Atwp",
             "Ramp 3:30",
             "M.c. 20",
             "Speed skat 10",
@@ -35415,7 +40273,7 @@ const exerciseData = {
           "exercises": [
             "Leg circles L",
             "Leg circles R",
-            "atwp",
+            "Atwp",
             "Ramp 3:30",
             "M.c. 20",
             "Speed skate 10",
@@ -36141,7 +40999,7 @@ const exerciseData = {
             "Kb swing",
             "V up",
             "Band Skiers",
-            "Leg lifts"
+            "Leg lift"
           ]
         },
         {
@@ -36188,7 +41046,7 @@ const exerciseData = {
           "exercises": [
             "Lunge squat lunge",
             "Push up knee tuck",
-            "atwp"
+            "Atwp"
           ]
         },
         {
@@ -36222,7 +41080,7 @@ const exerciseData = {
           "phase": "3 min ramp",
           "exercises": [
             "Wide drops",
-            "M.c",
+            "M.c.",
             "R. lunge",
             "Sh. taps"
           ]
@@ -36393,6 +41251,203 @@ const exerciseData = {
             "Band pull thru",
             "Man maker",
             "Stretch"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "filename": "revision_114001_2026-11-05_07-44-32.txt",
+      "phases": [
+        {
+          "phase": "Abs 3 x 10",
+          "exercises": [
+            "Criss cross leg lifts",
+            "Side plank clams L/R",
+            "Pointer"
+          ]
+        },
+        {
+          "phase": "3 min ramp 10 reps",
+          "exercises": [
+            "Db drop squat",
+            "Shoulder tap",
+            "Dd toe touch"
+          ]
+        },
+        {
+          "phase": "3 x 12",
+          "exercises": [
+            "Incline bench",
+            "Db sumos",
+            "Db one arm row",
+            "Ss arnold press"
+          ]
+        },
+        {
+          "phase": "Finisher",
+          "exercises": [
+            "Db compex",
+            "8 reps x 4",
+            "Db rdl",
+            "Db s. Rows",
+            "Db squat"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "filename": "revision_114015_2026-11-06_02-48-55.txt",
+      "phases": [
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "Band squat",
+            "Band lateral taps"
+          ]
+        },
+        {
+          "phase": "40/15x2",
+          "exercises": [
+            "Band bridge lat pull",
+            "Alt floor press",
+            "Butterfly sit up"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Bulgarian Split Squat",
+            "Single leg curl",
+            "Single calf raise"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Db tricep ext",
+            "Db curl",
+            "Box jump squat"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "filename": "revision_114044_2026-11-06_16-19-27.txt",
+      "phases": [
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "Band squat",
+            "Band plank jack"
+          ]
+        },
+        {
+          "phase": "40/15x2",
+          "exercises": [
+            "Band bridge lat pull",
+            "Alt floor press",
+            "Ab mat butterfly sit up"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Bulgarian Split Squat",
+            "Single leg curl",
+            "Single calf raise"
+          ]
+        },
+        {
+          "phase": "3 x 10",
+          "exercises": [
+            "Db tricep ext",
+            "Db curl",
+            "Box jump squat"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "filename": "revision_114047_2026-11-11_18-58-23.txt",
+      "phases": [
+        {
+          "phase": "25/10x3",
+          "exercises": [
+            "Plank hip dips",
+            "Star crunch",
+            "Superman hold"
+          ]
+        },
+        {
+          "phase": "25/10x3",
+          "exercises": [
+            "f/b lunge l",
+            "f/b lunge r",
+            "Static marches"
+          ]
+        },
+        {
+          "phase": "Emom",
+          "exercises": [
+            "Drop squat 30",
+            "V crunch 30",
+            "Kb swing 20",
+            "Feet over kb 20"
+          ]
+        },
+        {
+          "phase": "Ladder 5 up (5min)",
+          "exercises": [
+            "Push up",
+            "Db dead/hip pull"
+          ]
+        },
+        {
+          "phase": "stretch",
+          "exercises": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "filename": "revision_114077_2026-12-09_16-36-04.txt",
+      "phases": [
+        {
+          "phase": "30/10x3",
+          "exercises": [
+            "Basic crunch",
+            "Penguins",
+            "Feet over kb"
+          ]
+        },
+        {
+          "phase": "Tabata",
+          "exercises": [
+            "Band f/b jack",
+            "Band hydrant",
+            "Band seal",
+            "Band jump sq"
+          ]
+        },
+        {
+          "phase": "60/40/30 (15 off)",
+          "exercises": [
+            "Db goblet squat",
+            "Band swim",
+            "Db sumo dl",
+            "Dd sh tap dd toe touch"
+          ]
+        },
+        {
+          "phase": "2 x 15",
+          "exercises": [
+            "Band curl",
+            "Band kickback",
+            "Slider knee tuck"
           ]
         }
       ]
@@ -36886,7 +41941,7 @@ const exerciseData = {
           "phase": "Tabata",
           "exercises": [
             "Drop squat",
-            "M.c",
+            "M.c.",
             "Runner lunge",
             "Sh tap",
             "Db complex"
